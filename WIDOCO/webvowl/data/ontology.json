@@ -1,0 +1,1132 @@
+{
+  "_comment" : "Created with OWL2VOWL (version 0.3.5), http://vowl.visualdataweb.org",
+  "header" : {
+    "languages" : [ "en" ],
+    "baseIris" : [ "http://www.w3.org/1999/02/22-rdf-syntax-ns", "http://www.w3.org/2002/07/owl", "http://www.w3.org/2000/01/rdf-schema", "http://www.w3.org/2001/XMLSchema", "http://www.semanticweb.org/mdro" ],
+    "iri" : "http://www.semanticweb.org/mdro#"
+  },
+  "namespace" : [ ],
+  "class" : [ {
+    "id" : "23",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "24",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "25",
+    "type" : "rdfs:Literal"
+  }, {
+    "id" : "26",
+    "type" : "owl:Thing"
+  }, {
+    "id" : "8",
+    "type" : "owl:Class"
+  }, {
+    "id" : "13",
+    "type" : "owl:Class"
+  }, {
+    "id" : "29",
+    "type" : "owl:Class"
+  }, {
+    "id" : "30",
+    "type" : "owl:Class"
+  }, {
+    "id" : "15",
+    "type" : "owl:Class"
+  }, {
+    "id" : "32",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "33",
+    "type" : "owl:Class"
+  }, {
+    "id" : "34",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "28",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "4",
+    "type" : "owl:Class"
+  }, {
+    "id" : "35",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "36",
+    "type" : "owl:Class"
+  }, {
+    "id" : "37",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "38",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "39",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "40",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "41",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "42",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "45",
+    "type" : "owl:Class"
+  }, {
+    "id" : "47",
+    "type" : "owl:Class"
+  }, {
+    "id" : "2",
+    "type" : "owl:Class"
+  }, {
+    "id" : "18",
+    "type" : "owl:Class"
+  }, {
+    "id" : "12",
+    "type" : "owl:Class"
+  }, {
+    "id" : "1",
+    "type" : "owl:Class"
+  }, {
+    "id" : "22",
+    "type" : "owl:Class"
+  }, {
+    "id" : "7",
+    "type" : "owl:Class"
+  }, {
+    "id" : "78",
+    "type" : "owl:Class"
+  }, {
+    "id" : "71",
+    "type" : "owl:Class"
+  }, {
+    "id" : "16",
+    "type" : "owl:Class"
+  }, {
+    "id" : "5",
+    "type" : "owl:Class"
+  }, {
+    "id" : "48",
+    "type" : "owl:Class"
+  }, {
+    "id" : "60",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "77",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "86",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "87",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "88",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "55",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "49",
+    "type" : "owl:Class"
+  }, {
+    "id" : "52",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "81",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "10",
+    "type" : "owl:Class"
+  }, {
+    "id" : "65",
+    "type" : "owl:Class"
+  }, {
+    "id" : "20",
+    "type" : "owl:Class"
+  } ],
+  "classAttribute" : [ {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "23",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "24",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
+    "id" : "25",
+    "label" : {
+      "IRI-based" : "Literal",
+      "undefined" : "Literal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2002/07/owl#Thing",
+    "baseIri" : "http://owl2vowl.de",
+    "id" : "26",
+    "label" : {
+      "undefined" : "Thing"
+    }
+  }, {
+    "iri" : "http://www.semanticweb.org/mdro#CompetentAuthority",
+    "baseIri" : "http://www.semanticweb.org/mdro",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "CompetentAuthority"
+    },
+    "id" : "8"
+  }, {
+    "iri" : "http://www.semanticweb.org/mdro#Incident",
+    "baseIri" : "http://www.semanticweb.org/mdro",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Incident",
+      "en" : "Incident"
+    },
+    "subClasses" : [ "20", "12" ],
+    "comment" : {
+      "en" : "A reportable event involving a medical device"
+    },
+    "id" : "13"
+  }, {
+    "iri" : "http://www.semanticweb.org/mdro#ImplantableDevice",
+    "baseIri" : "http://www.semanticweb.org/mdro",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ImplantableDevice"
+    },
+    "id" : "29",
+    "superClasses" : [ "1" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/mdro#ReusableDevice",
+    "baseIri" : "http://www.semanticweb.org/mdro",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ReusableDevice"
+    },
+    "id" : "30",
+    "superClasses" : [ "1" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/mdro#FieldCorrection",
+    "baseIri" : "http://www.semanticweb.org/mdro",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "FieldCorrection"
+    },
+    "id" : "15",
+    "superClasses" : [ "16" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#dateTime",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "32",
+    "label" : {
+      "IRI-based" : "dateTime"
+    }
+  }, {
+    "iri" : "http://www.semanticweb.org/mdro#IVDDevice",
+    "baseIri" : "http://www.semanticweb.org/mdro",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "IVDDevice"
+    },
+    "id" : "33",
+    "superClasses" : [ "1" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "34",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "28",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.semanticweb.org/mdro#ClassIIa",
+    "baseIri" : "http://www.semanticweb.org/mdro",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ClassIIa"
+    },
+    "id" : "4",
+    "superClasses" : [ "5" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "35",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.semanticweb.org/mdro#ClassIIb",
+    "baseIri" : "http://www.semanticweb.org/mdro",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ClassIIb"
+    },
+    "id" : "36",
+    "superClasses" : [ "5" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "37",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "38",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#integer",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "39",
+    "label" : {
+      "IRI-based" : "integer"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "40",
+    "label" : {
+      "IRI-based" : "boolean"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "41",
+    "label" : {
+      "IRI-based" : "boolean"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "42",
+    "label" : {
+      "IRI-based" : "boolean"
+    }
+  }, {
+    "iri" : "http://www.semanticweb.org/mdro#BiologicalRisk",
+    "baseIri" : "http://www.semanticweb.org/mdro",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "BiologicalRisk"
+    },
+    "id" : "45",
+    "superClasses" : [ "2" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/mdro#ActiveDevice",
+    "baseIri" : "http://www.semanticweb.org/mdro",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ActiveDevice"
+    },
+    "id" : "47",
+    "superClasses" : [ "1" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/mdro#Risk",
+    "baseIri" : "http://www.semanticweb.org/mdro",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Risk",
+      "en" : "Risk"
+    },
+    "subClasses" : [ "45", "48", "49" ],
+    "comment" : {
+      "en" : "A potential hazard associated with a medical device"
+    },
+    "id" : "2"
+  }, {
+    "iri" : "http://www.semanticweb.org/mdro#SafetyAlert",
+    "baseIri" : "http://www.semanticweb.org/mdro",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "SafetyAlert"
+    },
+    "id" : "18",
+    "superClasses" : [ "16" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/mdro#NonSeriousIncident",
+    "baseIri" : "http://www.semanticweb.org/mdro",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "NonSeriousIncident"
+    },
+    "id" : "12",
+    "superClasses" : [ "13" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/mdro#Device",
+    "baseIri" : "http://www.semanticweb.org/mdro",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Device",
+      "en" : "Medical Device"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/mdro#HeartMate3LVAD",
+      "baseIri" : "http://www.semanticweb.org/mdro",
+      "annotations" : {
+        "seeAlso" : [ {
+          "identifier" : "seeAlso",
+          "language" : "undefined",
+          "value" : "http://dbpedia.org/resource/HeartMate_3",
+          "type" : "iri"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "HeartMate3LVAD"
+      }
+    } ],
+    "subClasses" : [ "65", "33", "47", "29", "30" ],
+    "comment" : {
+      "en" : "A medical device regulated under the EU MDR/IVDR framework"
+    },
+    "id" : "1"
+  }, {
+    "iri" : "http://www.semanticweb.org/mdro#Recall",
+    "baseIri" : "http://www.semanticweb.org/mdro",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Recall"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/mdro#FSCA001",
+      "baseIri" : "http://www.semanticweb.org/mdro",
+      "labels" : {
+        "IRI-based" : "FSCA001"
+      }
+    } ],
+    "id" : "22",
+    "superClasses" : [ "16" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/mdro#Manufacturer",
+    "baseIri" : "http://www.semanticweb.org/mdro",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Manufacturer",
+      "en" : "Manufacturer"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/mdro#MedtronicPlc",
+      "baseIri" : "http://www.semanticweb.org/mdro",
+      "annotations" : {
+        "seeAlso" : [ {
+          "identifier" : "seeAlso",
+          "language" : "undefined",
+          "value" : "http://dbpedia.org/resource/Medtronic",
+          "type" : "iri"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "MedtronicPlc"
+      }
+    } ],
+    "id" : "7"
+  }, {
+    "iri" : "http://www.semanticweb.org/mdro#RegulatoryFramework",
+    "baseIri" : "http://www.semanticweb.org/mdro",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "RegulatoryFramework"
+    },
+    "id" : "78"
+  }, {
+    "iri" : "http://www.semanticweb.org/mdro#ClassI",
+    "baseIri" : "http://www.semanticweb.org/mdro",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ClassI"
+    },
+    "id" : "71",
+    "superClasses" : [ "5" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/mdro#CorrectiveAction",
+    "baseIri" : "http://www.semanticweb.org/mdro",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "CorrectiveAction",
+      "en" : "Corrective Action"
+    },
+    "subClasses" : [ "18", "15", "22" ],
+    "comment" : {
+      "en" : "A field safety corrective action taken in response to an incident"
+    },
+    "id" : "16"
+  }, {
+    "iri" : "http://www.semanticweb.org/mdro#RiskClass",
+    "baseIri" : "http://www.semanticweb.org/mdro",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "RiskClass"
+    },
+    "subClasses" : [ "10", "4", "36", "71" ],
+    "id" : "5"
+  }, {
+    "iri" : "http://www.semanticweb.org/mdro#UsageRisk",
+    "baseIri" : "http://www.semanticweb.org/mdro",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "UsageRisk"
+    },
+    "id" : "48",
+    "superClasses" : [ "2" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#dateTime",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "60",
+    "label" : {
+      "IRI-based" : "dateTime"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "77",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "86",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#integer",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "87",
+    "label" : {
+      "IRI-based" : "integer"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "88",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "55",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.semanticweb.org/mdro#MalfunctionRisk",
+    "baseIri" : "http://www.semanticweb.org/mdro",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "MalfunctionRisk"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/mdro#RSK001",
+      "baseIri" : "http://www.semanticweb.org/mdro",
+      "annotations" : {
+        "seeAlso" : [ {
+          "identifier" : "seeAlso",
+          "language" : "undefined",
+          "value" : "http://dbpedia.org/resource/Medical_device",
+          "type" : "iri"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "RSK001"
+      }
+    } ],
+    "id" : "49",
+    "superClasses" : [ "2" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "52",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "81",
+    "label" : {
+      "IRI-based" : "boolean"
+    }
+  }, {
+    "iri" : "http://www.semanticweb.org/mdro#ClassIII",
+    "baseIri" : "http://www.semanticweb.org/mdro",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ClassIII"
+    },
+    "id" : "10",
+    "superClasses" : [ "5" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/mdro#HighRiskDevice",
+    "baseIri" : "http://www.semanticweb.org/mdro",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "HighRiskDevice"
+    },
+    "id" : "65",
+    "superClasses" : [ "1" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/mdro#SeriousIncident",
+    "baseIri" : "http://www.semanticweb.org/mdro",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "SeriousIncident"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/mdro#INC001",
+      "baseIri" : "http://www.semanticweb.org/mdro",
+      "labels" : {
+        "IRI-based" : "INC001"
+      }
+    } ],
+    "id" : "20",
+    "superClasses" : [ "13" ]
+  } ],
+  "property" : [ {
+    "id" : "0",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "3",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "6",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "9",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "11",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "14",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "17",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "19",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "21",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "27",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "31",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "43",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "44",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "46",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "50",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "51",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "53",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "54",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "56",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "57",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "58",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "59",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "61",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "62",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "63",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "64",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "66",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "67",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "68",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "69",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "70",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "72",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "73",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "74",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "75",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "76",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "79",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "80",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "82",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "83",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "84",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "85",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "89",
+    "type" : "owl:allValuesFrom"
+  }, {
+    "id" : "90",
+    "type" : "owl:someValuesFrom"
+  }, {
+    "id" : "91",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "92",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "93",
+    "type" : "owl:datatypeProperty"
+  } ],
+  "propertyAttribute" : [ {
+    "iri" : "http://www.semanticweb.org/mdro#hasRisk",
+    "baseIri" : "http://www.semanticweb.org/mdro",
+    "range" : "2",
+    "label" : {
+      "IRI-based" : "hasRisk"
+    },
+    "domain" : "1",
+    "attributes" : [ "object" ],
+    "id" : "0"
+  }, {
+    "range" : "5",
+    "domain" : "4",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "3"
+  }, {
+    "iri" : "http://www.semanticweb.org/mdro#supervisedBy",
+    "baseIri" : "http://www.semanticweb.org/mdro",
+    "range" : "8",
+    "label" : {
+      "IRI-based" : "supervisedBy"
+    },
+    "domain" : "7",
+    "attributes" : [ "object" ],
+    "id" : "6"
+  }, {
+    "range" : "5",
+    "domain" : "10",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "9"
+  }, {
+    "range" : "13",
+    "domain" : "12",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "11"
+  }, {
+    "range" : "16",
+    "domain" : "15",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "14"
+  }, {
+    "range" : "16",
+    "domain" : "18",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "17"
+  }, {
+    "range" : "13",
+    "domain" : "20",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "19"
+  }, {
+    "range" : "16",
+    "domain" : "22",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "21"
+  }, {
+    "iri" : "http://www.semanticweb.org/mdro#severity",
+    "baseIri" : "http://www.semanticweb.org/mdro",
+    "range" : "28",
+    "label" : {
+      "IRI-based" : "severity"
+    },
+    "domain" : "2",
+    "attributes" : [ "datatype" ],
+    "id" : "27"
+  }, {
+    "iri" : "http://www.semanticweb.org/mdro#reportDate",
+    "baseIri" : "http://www.semanticweb.org/mdro",
+    "range" : "32",
+    "label" : {
+      "IRI-based" : "reportDate"
+    },
+    "domain" : "13",
+    "attributes" : [ "datatype" ],
+    "id" : "31"
+  }, {
+    "iri" : "http://www.semanticweb.org/mdro#outcome",
+    "baseIri" : "http://www.semanticweb.org/mdro",
+    "range" : "35",
+    "label" : {
+      "IRI-based" : "outcome"
+    },
+    "domain" : "13",
+    "attributes" : [ "datatype" ],
+    "id" : "43"
+  }, {
+    "iri" : "http://www.semanticweb.org/mdro#addressesIncident",
+    "baseIri" : "http://www.semanticweb.org/mdro",
+    "range" : "13",
+    "label" : {
+      "IRI-based" : "addressesIncident"
+    },
+    "domain" : "16",
+    "attributes" : [ "object" ],
+    "id" : "44"
+  }, {
+    "iri" : "http://www.semanticweb.org/mdro#udiDi",
+    "baseIri" : "http://www.semanticweb.org/mdro",
+    "range" : "23",
+    "label" : {
+      "IRI-based" : "udiDi"
+    },
+    "domain" : "1",
+    "attributes" : [ "datatype" ],
+    "id" : "46"
+  }, {
+    "iri" : "http://www.semanticweb.org/mdro#isReusable",
+    "baseIri" : "http://www.semanticweb.org/mdro",
+    "range" : "41",
+    "label" : {
+      "IRI-based" : "isReusable"
+    },
+    "domain" : "1",
+    "attributes" : [ "datatype" ],
+    "id" : "50"
+  }, {
+    "iri" : "http://www.semanticweb.org/mdro#intendedPurpose",
+    "baseIri" : "http://www.semanticweb.org/mdro",
+    "range" : "52",
+    "label" : {
+      "IRI-based" : "intendedPurpose"
+    },
+    "domain" : "1",
+    "attributes" : [ "datatype" ],
+    "id" : "51"
+  }, {
+    "iri" : "http://www.semanticweb.org/mdro#manufacturedBy",
+    "baseIri" : "http://www.semanticweb.org/mdro",
+    "range" : "7",
+    "label" : {
+      "IRI-based" : "manufacturedBy"
+    },
+    "domain" : "1",
+    "attributes" : [ "object" ],
+    "id" : "53"
+  }, {
+    "iri" : "http://www.semanticweb.org/mdro#imdrfCode",
+    "baseIri" : "http://www.semanticweb.org/mdro",
+    "range" : "55",
+    "label" : {
+      "IRI-based" : "imdrfCode"
+    },
+    "domain" : "2",
+    "attributes" : [ "datatype" ],
+    "id" : "54"
+  }, {
+    "iri" : "http://www.semanticweb.org/mdro#involvesDevice",
+    "baseIri" : "http://www.semanticweb.org/mdro",
+    "range" : "1",
+    "label" : {
+      "IRI-based" : "involvesDevice"
+    },
+    "domain" : "13",
+    "attributes" : [ "object" ],
+    "id" : "56"
+  }, {
+    "iri" : "http://www.semanticweb.org/mdro#probability",
+    "baseIri" : "http://www.semanticweb.org/mdro",
+    "range" : "34",
+    "label" : {
+      "IRI-based" : "probability"
+    },
+    "domain" : "2",
+    "attributes" : [ "datatype" ],
+    "id" : "57"
+  }, {
+    "range" : "1",
+    "domain" : "30",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "58"
+  }, {
+    "iri" : "http://www.semanticweb.org/mdro#actionDate",
+    "baseIri" : "http://www.semanticweb.org/mdro",
+    "range" : "60",
+    "label" : {
+      "IRI-based" : "actionDate"
+    },
+    "domain" : "16",
+    "attributes" : [ "datatype" ],
+    "id" : "59"
+  }, {
+    "iri" : "http://www.semanticweb.org/mdro#isIVD",
+    "baseIri" : "http://www.semanticweb.org/mdro",
+    "range" : "40",
+    "label" : {
+      "IRI-based" : "isIVD"
+    },
+    "domain" : "1",
+    "attributes" : [ "datatype" ],
+    "id" : "61"
+  }, {
+    "range" : "1",
+    "domain" : "29",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "62"
+  }, {
+    "iri" : "http://www.w3.org/2002/07/owl#topDataProperty",
+    "baseIri" : "http://www.w3.org/2002/07/owl",
+    "range" : "25",
+    "label" : {
+      "IRI-based" : "topDataProperty"
+    },
+    "domain" : "26",
+    "attributes" : [ "external", "datatype" ],
+    "id" : "63"
+  }, {
+    "range" : "1",
+    "domain" : "65",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "64"
+  }, {
+    "range" : "2",
+    "domain" : "49",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "66"
+  }, {
+    "range" : "1",
+    "domain" : "47",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "67"
+  }, {
+    "range" : "1",
+    "domain" : "33",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "68"
+  }, {
+    "iri" : "http://www.semanticweb.org/mdro#patientSex",
+    "baseIri" : "http://www.semanticweb.org/mdro",
+    "range" : "38",
+    "label" : {
+      "IRI-based" : "patientSex"
+    },
+    "domain" : "13",
+    "attributes" : [ "datatype" ],
+    "id" : "69"
+  }, {
+    "range" : "5",
+    "domain" : "71",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "70"
+  }, {
+    "range" : "5",
+    "domain" : "36",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "72"
+  }, {
+    "range" : "2",
+    "domain" : "48",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "73"
+  }, {
+    "range" : "2",
+    "domain" : "45",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "74"
+  }, {
+    "iri" : "http://www.semanticweb.org/mdro#manufacturerName",
+    "baseIri" : "http://www.semanticweb.org/mdro",
+    "range" : "37",
+    "label" : {
+      "IRI-based" : "manufacturerName"
+    },
+    "domain" : "7",
+    "attributes" : [ "datatype" ],
+    "id" : "75"
+  }, {
+    "iri" : "http://www.semanticweb.org/mdro#country",
+    "baseIri" : "http://www.semanticweb.org/mdro",
+    "range" : "77",
+    "label" : {
+      "IRI-based" : "country"
+    },
+    "domain" : "7",
+    "attributes" : [ "datatype" ],
+    "id" : "76"
+  }, {
+    "iri" : "http://www.semanticweb.org/mdro#hasRiskClass",
+    "baseIri" : "http://www.semanticweb.org/mdro",
+    "range" : "5",
+    "label" : {
+      "IRI-based" : "hasRiskClass"
+    },
+    "domain" : "1",
+    "attributes" : [ "object" ],
+    "id" : "79"
+  }, {
+    "iri" : "http://www.semanticweb.org/mdro#isActive",
+    "baseIri" : "http://www.semanticweb.org/mdro",
+    "range" : "81",
+    "label" : {
+      "IRI-based" : "isActive"
+    },
+    "domain" : "1",
+    "attributes" : [ "datatype" ],
+    "id" : "80"
+  }, {
+    "iri" : "http://www.semanticweb.org/mdro#patientAge",
+    "baseIri" : "http://www.semanticweb.org/mdro",
+    "range" : "39",
+    "label" : {
+      "IRI-based" : "patientAge"
+    },
+    "domain" : "13",
+    "attributes" : [ "datatype" ],
+    "id" : "82"
+  }, {
+    "iri" : "http://www.semanticweb.org/mdro#isImplantable",
+    "baseIri" : "http://www.semanticweb.org/mdro",
+    "range" : "42",
+    "label" : {
+      "IRI-based" : "isImplantable"
+    },
+    "domain" : "1",
+    "attributes" : [ "datatype" ],
+    "id" : "83"
+  }, {
+    "iri" : "http://www.semanticweb.org/mdro#hasCorrectiveAction",
+    "baseIri" : "http://www.semanticweb.org/mdro",
+    "range" : "16",
+    "label" : {
+      "IRI-based" : "hasCorrectiveAction"
+    },
+    "domain" : "13",
+    "attributes" : [ "object" ],
+    "id" : "84"
+  }, {
+    "iri" : "http://www.semanticweb.org/mdro#deviceName",
+    "baseIri" : "http://www.semanticweb.org/mdro",
+    "range" : "86",
+    "label" : {
+      "IRI-based" : "deviceName"
+    },
+    "domain" : "1",
+    "attributes" : [ "datatype" ],
+    "id" : "85"
+  }, {
+    "iri" : "http://www.semanticweb.org/mdro#addressesIncident",
+    "baseIri" : "http://www.semanticweb.org/mdro",
+    "range" : "13",
+    "label" : {
+      "IRI-based" : "addressesIncident"
+    },
+    "domain" : "16",
+    "attributes" : [ "allValues", "object" ],
+    "id" : "89"
+  }, {
+    "iri" : "http://www.semanticweb.org/mdro#hasRisk",
+    "baseIri" : "http://www.semanticweb.org/mdro",
+    "range" : "2",
+    "label" : {
+      "IRI-based" : "hasRisk"
+    },
+    "domain" : "1",
+    "attributes" : [ "someValues", "object" ],
+    "id" : "90"
+  }, {
+    "iri" : "http://www.semanticweb.org/mdro#status",
+    "baseIri" : "http://www.semanticweb.org/mdro",
+    "range" : "24",
+    "label" : {
+      "IRI-based" : "status"
+    },
+    "domain" : "16",
+    "attributes" : [ "datatype" ],
+    "id" : "91"
+  }, {
+    "iri" : "http://www.semanticweb.org/mdro#eudameSrn",
+    "baseIri" : "http://www.semanticweb.org/mdro",
+    "range" : "88",
+    "label" : {
+      "IRI-based" : "eudameSrn"
+    },
+    "domain" : "7",
+    "attributes" : [ "datatype" ],
+    "id" : "92"
+  }, {
+    "iri" : "http://www.semanticweb.org/mdro#devicesAffected",
+    "baseIri" : "http://www.semanticweb.org/mdro",
+    "range" : "87",
+    "label" : {
+      "IRI-based" : "devicesAffected"
+    },
+    "domain" : "16",
+    "attributes" : [ "datatype" ],
+    "id" : "93"
+  } ]
+}

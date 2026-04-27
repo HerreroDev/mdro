@@ -1,0 +1,432 @@
+<http://www.semanticweb.org/mdro#> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
+# 
+# 
+# #################################################################
+# #
+# #    Object Properties
+# #
+# #################################################################
+# 
+# 
+# http://www.semanticweb.org/mdro#addressesIncident
+<http://www.semanticweb.org/mdro#addressesIncident> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/mdro#addressesIncident> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/mdro#CorrectiveAction> .
+<http://www.semanticweb.org/mdro#addressesIncident> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/mdro#Incident> .
+# 
+# http://www.semanticweb.org/mdro#hasCorrectiveAction
+<http://www.semanticweb.org/mdro#hasCorrectiveAction> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/mdro#hasCorrectiveAction> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/mdro#Incident> .
+<http://www.semanticweb.org/mdro#hasCorrectiveAction> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/mdro#CorrectiveAction> .
+# 
+# http://www.semanticweb.org/mdro#hasRisk
+<http://www.semanticweb.org/mdro#hasRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/mdro#hasRisk> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/mdro#Device> .
+<http://www.semanticweb.org/mdro#hasRisk> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/mdro#Risk> .
+# 
+# http://www.semanticweb.org/mdro#hasRiskClass
+<http://www.semanticweb.org/mdro#hasRiskClass> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/mdro#hasRiskClass> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/mdro#Device> .
+<http://www.semanticweb.org/mdro#hasRiskClass> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/mdro#RiskClass> .
+# 
+# http://www.semanticweb.org/mdro#involvesDevice
+<http://www.semanticweb.org/mdro#involvesDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/mdro#involvesDevice> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/mdro#Incident> .
+<http://www.semanticweb.org/mdro#involvesDevice> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/mdro#Device> .
+# 
+# http://www.semanticweb.org/mdro#manufacturedBy
+<http://www.semanticweb.org/mdro#manufacturedBy> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/mdro#manufacturedBy> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/mdro#Device> .
+<http://www.semanticweb.org/mdro#manufacturedBy> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/mdro#Manufacturer> .
+# 
+# http://www.semanticweb.org/mdro#supervisedBy
+<http://www.semanticweb.org/mdro#supervisedBy> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/mdro#supervisedBy> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/mdro#Manufacturer> .
+<http://www.semanticweb.org/mdro#supervisedBy> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/mdro#CompetentAuthority> .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Data properties
+# #
+# #################################################################
+# 
+# 
+# http://www.semanticweb.org/mdro#actionDate
+<http://www.semanticweb.org/mdro#actionDate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/mdro#actionDate> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/mdro#CorrectiveAction> .
+<http://www.semanticweb.org/mdro#actionDate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#dateTime> .
+# 
+# http://www.semanticweb.org/mdro#country
+<http://www.semanticweb.org/mdro#country> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/mdro#country> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/mdro#Manufacturer> .
+<http://www.semanticweb.org/mdro#country> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+# 
+# http://www.semanticweb.org/mdro#deviceName
+<http://www.semanticweb.org/mdro#deviceName> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/mdro#deviceName> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/mdro#Device> .
+<http://www.semanticweb.org/mdro#deviceName> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+# 
+# http://www.semanticweb.org/mdro#devicesAffected
+<http://www.semanticweb.org/mdro#devicesAffected> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/mdro#devicesAffected> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/mdro#CorrectiveAction> .
+<http://www.semanticweb.org/mdro#devicesAffected> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#integer> .
+# 
+# http://www.semanticweb.org/mdro#eudameSrn
+<http://www.semanticweb.org/mdro#eudameSrn> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/mdro#eudameSrn> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.semanticweb.org/mdro#eudameSrn> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/mdro#Manufacturer> .
+<http://www.semanticweb.org/mdro#eudameSrn> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+# 
+# http://www.semanticweb.org/mdro#imdrfCode
+<http://www.semanticweb.org/mdro#imdrfCode> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/mdro#imdrfCode> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/mdro#Risk> .
+<http://www.semanticweb.org/mdro#imdrfCode> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+# 
+# http://www.semanticweb.org/mdro#intendedPurpose
+<http://www.semanticweb.org/mdro#intendedPurpose> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/mdro#intendedPurpose> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/mdro#Device> .
+<http://www.semanticweb.org/mdro#intendedPurpose> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+# 
+# http://www.semanticweb.org/mdro#isActive
+<http://www.semanticweb.org/mdro#isActive> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/mdro#isActive> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/mdro#Device> .
+<http://www.semanticweb.org/mdro#isActive> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
+# 
+# http://www.semanticweb.org/mdro#isIVD
+<http://www.semanticweb.org/mdro#isIVD> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/mdro#isIVD> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/mdro#Device> .
+<http://www.semanticweb.org/mdro#isIVD> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
+# 
+# http://www.semanticweb.org/mdro#isImplantable
+<http://www.semanticweb.org/mdro#isImplantable> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/mdro#isImplantable> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/mdro#Device> .
+<http://www.semanticweb.org/mdro#isImplantable> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
+# 
+# http://www.semanticweb.org/mdro#isReusable
+<http://www.semanticweb.org/mdro#isReusable> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/mdro#isReusable> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/mdro#Device> .
+<http://www.semanticweb.org/mdro#isReusable> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
+# 
+# http://www.semanticweb.org/mdro#manufacturerName
+<http://www.semanticweb.org/mdro#manufacturerName> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/mdro#manufacturerName> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/mdro#Manufacturer> .
+<http://www.semanticweb.org/mdro#manufacturerName> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+# 
+# http://www.semanticweb.org/mdro#outcome
+<http://www.semanticweb.org/mdro#outcome> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/mdro#outcome> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/mdro#Incident> .
+<http://www.semanticweb.org/mdro#outcome> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+# 
+# http://www.semanticweb.org/mdro#patientAge
+<http://www.semanticweb.org/mdro#patientAge> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/mdro#patientAge> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.semanticweb.org/mdro#patientAge> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/mdro#Incident> .
+<http://www.semanticweb.org/mdro#patientAge> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#integer> .
+# 
+# http://www.semanticweb.org/mdro#patientSex
+<http://www.semanticweb.org/mdro#patientSex> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/mdro#patientSex> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/mdro#Incident> .
+<http://www.semanticweb.org/mdro#patientSex> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+# 
+# http://www.semanticweb.org/mdro#probability
+<http://www.semanticweb.org/mdro#probability> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/mdro#probability> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/mdro#Risk> .
+<http://www.semanticweb.org/mdro#probability> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+# 
+# http://www.semanticweb.org/mdro#reportDate
+<http://www.semanticweb.org/mdro#reportDate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/mdro#reportDate> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/mdro#Incident> .
+<http://www.semanticweb.org/mdro#reportDate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#dateTime> .
+# 
+# http://www.semanticweb.org/mdro#severity
+<http://www.semanticweb.org/mdro#severity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/mdro#severity> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/mdro#Risk> .
+<http://www.semanticweb.org/mdro#severity> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+# 
+# http://www.semanticweb.org/mdro#status
+<http://www.semanticweb.org/mdro#status> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/mdro#status> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/mdro#CorrectiveAction> .
+<http://www.semanticweb.org/mdro#status> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+# 
+# http://www.semanticweb.org/mdro#udiDi
+<http://www.semanticweb.org/mdro#udiDi> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/mdro#udiDi> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/mdro#Device> .
+<http://www.semanticweb.org/mdro#udiDi> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Classes
+# #
+# #################################################################
+# 
+# 
+# http://www.semanticweb.org/mdro#ActiveDevice
+<http://www.semanticweb.org/mdro#ActiveDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/mdro#ActiveDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/mdro#Device> .
+# 
+# http://www.semanticweb.org/mdro#BiologicalRisk
+<http://www.semanticweb.org/mdro#BiologicalRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/mdro#BiologicalRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/mdro#Risk> .
+# 
+# http://www.semanticweb.org/mdro#ClassI
+<http://www.semanticweb.org/mdro#ClassI> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/mdro#ClassI> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/mdro#RiskClass> .
+# 
+# http://www.semanticweb.org/mdro#ClassIII
+<http://www.semanticweb.org/mdro#ClassIII> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/mdro#ClassIII> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/mdro#RiskClass> .
+# 
+# http://www.semanticweb.org/mdro#ClassIIa
+<http://www.semanticweb.org/mdro#ClassIIa> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/mdro#ClassIIa> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/mdro#RiskClass> .
+# 
+# http://www.semanticweb.org/mdro#ClassIIb
+<http://www.semanticweb.org/mdro#ClassIIb> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/mdro#ClassIIb> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/mdro#RiskClass> .
+# 
+# http://www.semanticweb.org/mdro#CompetentAuthority
+<http://www.semanticweb.org/mdro#CompetentAuthority> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+# 
+# http://www.semanticweb.org/mdro#CorrectiveAction
+<http://www.semanticweb.org/mdro#CorrectiveAction> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/mdro#CorrectiveAction> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid1 .
+_:genid1 <http://www.w3.org/2002/07/owl#allValuesFrom> <http://www.semanticweb.org/mdro#Incident> .
+_:genid1 <http://www.w3.org/2002/07/owl#onProperty> <http://www.semanticweb.org/mdro#addressesIncident> .
+_:genid1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.semanticweb.org/mdro#CorrectiveAction> <http://www.w3.org/2000/01/rdf-schema#comment> "A field safety corrective action taken in response to an incident"@en .
+<http://www.semanticweb.org/mdro#CorrectiveAction> <http://www.w3.org/2000/01/rdf-schema#label> "Corrective Action"@en .
+# 
+# http://www.semanticweb.org/mdro#Device
+<http://www.semanticweb.org/mdro#Device> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/mdro#Device> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2 .
+_:genid2 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.semanticweb.org/mdro#Risk> .
+_:genid2 <http://www.w3.org/2002/07/owl#onProperty> <http://www.semanticweb.org/mdro#hasRisk> .
+_:genid2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.semanticweb.org/mdro#Device> <http://www.w3.org/2000/01/rdf-schema#comment> "A medical device regulated under the EU MDR/IVDR framework"@en .
+<http://www.semanticweb.org/mdro#Device> <http://www.w3.org/2000/01/rdf-schema#label> "Medical Device"@en .
+# 
+# http://www.semanticweb.org/mdro#FieldCorrection
+<http://www.semanticweb.org/mdro#FieldCorrection> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/mdro#FieldCorrection> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/mdro#CorrectiveAction> .
+# 
+# http://www.semanticweb.org/mdro#HighRiskDevice
+<http://www.semanticweb.org/mdro#HighRiskDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/mdro#HighRiskDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/mdro#Device> .
+# 
+# http://www.semanticweb.org/mdro#IVDDevice
+<http://www.semanticweb.org/mdro#IVDDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/mdro#IVDDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/mdro#Device> .
+# 
+# http://www.semanticweb.org/mdro#ImplantableDevice
+<http://www.semanticweb.org/mdro#ImplantableDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/mdro#ImplantableDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/mdro#Device> .
+# 
+# http://www.semanticweb.org/mdro#Incident
+<http://www.semanticweb.org/mdro#Incident> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/mdro#Incident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid3 .
+_:genid3 <http://www.w3.org/2002/07/owl#onClass> <http://www.semanticweb.org/mdro#Device> .
+_:genid3 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid3 <http://www.w3.org/2002/07/owl#onProperty> <http://www.semanticweb.org/mdro#involvesDevice> .
+_:genid3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.semanticweb.org/mdro#Incident> <http://www.w3.org/2000/01/rdf-schema#comment> "A reportable event involving a medical device"@en .
+<http://www.semanticweb.org/mdro#Incident> <http://www.w3.org/2000/01/rdf-schema#label> "Incident"@en .
+# 
+# http://www.semanticweb.org/mdro#MalfunctionRisk
+<http://www.semanticweb.org/mdro#MalfunctionRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/mdro#MalfunctionRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/mdro#Risk> .
+# 
+# http://www.semanticweb.org/mdro#Manufacturer
+<http://www.semanticweb.org/mdro#Manufacturer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/mdro#Manufacturer> <http://www.w3.org/2000/01/rdf-schema#label> "A legal entity that manufactures medical devices"@en .
+<http://www.semanticweb.org/mdro#Manufacturer> <http://www.w3.org/2000/01/rdf-schema#label> "Manufacturer"@en .
+# 
+# http://www.semanticweb.org/mdro#NonSeriousIncident
+<http://www.semanticweb.org/mdro#NonSeriousIncident> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/mdro#NonSeriousIncident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/mdro#Incident> .
+# 
+# http://www.semanticweb.org/mdro#Recall
+<http://www.semanticweb.org/mdro#Recall> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/mdro#Recall> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/mdro#CorrectiveAction> .
+# 
+# http://www.semanticweb.org/mdro#RegulatoryFramework
+<http://www.semanticweb.org/mdro#RegulatoryFramework> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+# 
+# http://www.semanticweb.org/mdro#ReusableDevice
+<http://www.semanticweb.org/mdro#ReusableDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/mdro#ReusableDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/mdro#Device> .
+# 
+# http://www.semanticweb.org/mdro#Risk
+<http://www.semanticweb.org/mdro#Risk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/mdro#Risk> <http://www.w3.org/2000/01/rdf-schema#comment> "A potential hazard associated with a medical device"@en .
+<http://www.semanticweb.org/mdro#Risk> <http://www.w3.org/2000/01/rdf-schema#label> "Risk"@en .
+# 
+# http://www.semanticweb.org/mdro#RiskClass
+<http://www.semanticweb.org/mdro#RiskClass> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+# 
+# http://www.semanticweb.org/mdro#SafetyAlert
+<http://www.semanticweb.org/mdro#SafetyAlert> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/mdro#SafetyAlert> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/mdro#CorrectiveAction> .
+# 
+# http://www.semanticweb.org/mdro#SeriousIncident
+<http://www.semanticweb.org/mdro#SeriousIncident> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/mdro#SeriousIncident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/mdro#Incident> .
+# 
+# http://www.semanticweb.org/mdro#UsageRisk
+<http://www.semanticweb.org/mdro#UsageRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/mdro#UsageRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/mdro#Risk> .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Individuals
+# #
+# #################################################################
+# 
+# 
+# http://www.semanticweb.org/mdro#FSCA001
+<http://www.semanticweb.org/mdro#FSCA001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/mdro#FSCA001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/mdro#Recall> .
+<http://www.semanticweb.org/mdro#FSCA001> <http://www.semanticweb.org/mdro#addressesIncident> <http://www.semanticweb.org/mdro#INC001> .
+<http://www.semanticweb.org/mdro#FSCA001> <http://www.semanticweb.org/mdro#actionDate> "2024-02-01" .
+<http://www.semanticweb.org/mdro#FSCA001> <http://www.semanticweb.org/mdro#devicesAffected> "850"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/mdro#FSCA001> <http://www.semanticweb.org/mdro#status> "Open" .
+# 
+# http://www.semanticweb.org/mdro#HeartMate3LVAD
+<http://www.semanticweb.org/mdro#HeartMate3LVAD> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/mdro#HeartMate3LVAD> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/mdro#Device> .
+<http://www.semanticweb.org/mdro#HeartMate3LVAD> <http://www.semanticweb.org/mdro#hasRisk> <http://www.semanticweb.org/mdro#RSK001> .
+<http://www.semanticweb.org/mdro#HeartMate3LVAD> <http://www.semanticweb.org/mdro#manufacturedBy> <http://www.semanticweb.org/mdro#MedtronicPlc> .
+<http://www.semanticweb.org/mdro#HeartMate3LVAD> <http://www.semanticweb.org/mdro#deviceName> "\"HeartMate 3 LVAD\"" .
+<http://www.semanticweb.org/mdro#HeartMate3LVAD> <http://www.semanticweb.org/mdro#isActive> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.semanticweb.org/mdro#HeartMate3LVAD> <http://www.semanticweb.org/mdro#isImplantable> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.semanticweb.org/mdro#HeartMate3LVAD> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <http://dbpedia.org/resource/HeartMate_3> .
+# 
+# http://www.semanticweb.org/mdro#INC001
+<http://www.semanticweb.org/mdro#INC001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/mdro#INC001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/mdro#SeriousIncident> .
+<http://www.semanticweb.org/mdro#INC001> <http://www.semanticweb.org/mdro#involvesDevice> <http://www.semanticweb.org/mdro#HeartMate3LVAD> .
+<http://www.semanticweb.org/mdro#INC001> <http://www.semanticweb.org/mdro#outcome> "Serious patient injury" .
+<http://www.semanticweb.org/mdro#INC001> <http://www.semanticweb.org/mdro#patientAge> "58"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/mdro#INC001> <http://www.semanticweb.org/mdro#reportDate> "2024-01-15T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+# 
+# http://www.semanticweb.org/mdro#MedtronicPlc
+<http://www.semanticweb.org/mdro#MedtronicPlc> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/mdro#MedtronicPlc> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/mdro#Manufacturer> .
+<http://www.semanticweb.org/mdro#MedtronicPlc> <http://www.semanticweb.org/mdro#country> "Ireland" .
+<http://www.semanticweb.org/mdro#MedtronicPlc> <http://www.semanticweb.org/mdro#eudameSrn> "SRN-IE-MED-0001" .
+<http://www.semanticweb.org/mdro#MedtronicPlc> <http://www.semanticweb.org/mdro#manufacturerName> "Medtronic plc" .
+<http://www.semanticweb.org/mdro#MedtronicPlc> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <http://dbpedia.org/resource/Medtronic> .
+# 
+# http://www.semanticweb.org/mdro#RSK001
+<http://www.semanticweb.org/mdro#RSK001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/mdro#RSK001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/mdro#MalfunctionRisk> .
+<http://www.semanticweb.org/mdro#RSK001> <http://www.semanticweb.org/mdro#imdrfCode> "A0101" .
+<http://www.semanticweb.org/mdro#RSK001> <http://www.semanticweb.org/mdro#reportDate> "Low" .
+<http://www.semanticweb.org/mdro#RSK001> <http://www.semanticweb.org/mdro#severity> "Critical" .
+<http://www.semanticweb.org/mdro#RSK001> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <http://dbpedia.org/resource/Medical_device> .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Rules
+# #
+# #################################################################
+# 
+# 
+<urn:swrl:var#c> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#Variable> .
+<urn:swrl:var#i> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#Variable> .
+<urn:swrl:var#d> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#Variable> .
+<urn:swrl:var#r> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#Variable> .
+_:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#Imp> .
+_:genid13 <http://www.w3.org/2003/11/swrl#body> _:genid18 .
+_:genid18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid16 .
+_:genid16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid14 .
+_:genid14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid15 .
+_:genid15 <http://www.w3.org/2003/11/swrl#argument2> "Critical" .
+_:genid15 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#r> .
+_:genid15 <http://www.w3.org/2003/11/swrl#propertyPredicate> <http://www.semanticweb.org/mdro#severity> .
+_:genid15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom> .
+_:genid14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid17 .
+_:genid17 <http://www.w3.org/2003/11/swrl#argument2> <urn:swrl:var#r> .
+_:genid17 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#d> .
+_:genid17 <http://www.w3.org/2003/11/swrl#propertyPredicate> <http://www.semanticweb.org/mdro#hasRisk> .
+_:genid17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> .
+_:genid16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid19 .
+_:genid19 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#d> .
+_:genid19 <http://www.w3.org/2003/11/swrl#classPredicate> <http://www.semanticweb.org/mdro#Device> .
+_:genid19 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#ClassAtom> .
+_:genid18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid13 <http://www.w3.org/2003/11/swrl#head> _:genid20 .
+_:genid20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid21 .
+_:genid21 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#d> .
+_:genid21 <http://www.w3.org/2003/11/swrl#classPredicate> <http://www.semanticweb.org/mdro#HighRiskDevice> .
+_:genid21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#ClassAtom> .
+_:genid20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid22 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#Imp> .
+_:genid22 <http://www.w3.org/2003/11/swrl#body> _:genid27 .
+_:genid27 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid25 .
+_:genid25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid23 .
+_:genid23 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid23 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid24 .
+_:genid24 <http://www.w3.org/2003/11/swrl#argument2> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+_:genid24 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#d> .
+_:genid24 <http://www.w3.org/2003/11/swrl#propertyPredicate> <http://www.semanticweb.org/mdro#isImplantable> .
+_:genid24 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom> .
+_:genid23 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid26 .
+_:genid26 <http://www.w3.org/2003/11/swrl#argument2> <urn:swrl:var#d> .
+_:genid26 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#i> .
+_:genid26 <http://www.w3.org/2003/11/swrl#propertyPredicate> <http://www.semanticweb.org/mdro#involvesDevice> .
+_:genid26 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> .
+_:genid25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid27 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid28 .
+_:genid28 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#i> .
+_:genid28 <http://www.w3.org/2003/11/swrl#classPredicate> <http://www.semanticweb.org/mdro#Incident> .
+_:genid28 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#ClassAtom> .
+_:genid27 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid22 <http://www.w3.org/2003/11/swrl#head> _:genid29 .
+_:genid29 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid29 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid30 .
+_:genid30 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#i> .
+_:genid30 <http://www.w3.org/2003/11/swrl#classPredicate> <http://www.semanticweb.org/mdro#SeriousIncident> .
+_:genid30 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#ClassAtom> .
+_:genid29 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#Imp> .
+_:genid4 <http://www.w3.org/2003/11/swrl#body> _:genid9 .
+_:genid9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid7 .
+_:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid5 .
+_:genid5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid6 .
+_:genid6 <http://www.w3.org/2003/11/swrl#argument2> "Open" .
+_:genid6 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#c> .
+_:genid6 <http://www.w3.org/2003/11/swrl#propertyPredicate> <http://www.semanticweb.org/mdro#status> .
+_:genid6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom> .
+_:genid5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid8 .
+_:genid8 <http://www.w3.org/2003/11/swrl#argument2> <urn:swrl:var#i> .
+_:genid8 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#c> .
+_:genid8 <http://www.w3.org/2003/11/swrl#propertyPredicate> <http://www.semanticweb.org/mdro#addressesIncident> .
+_:genid8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> .
+_:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid10 .
+_:genid10 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#c> .
+_:genid10 <http://www.w3.org/2003/11/swrl#classPredicate> <http://www.semanticweb.org/mdro#CorrectiveAction> .
+_:genid10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#ClassAtom> .
+_:genid9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid4 <http://www.w3.org/2003/11/swrl#head> _:genid11 .
+_:genid11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid12 .
+_:genid12 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#i> .
+_:genid12 <http://www.w3.org/2003/11/swrl#classPredicate> <http://www.semanticweb.org/mdro#SeriousIncident> .
+_:genid12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#ClassAtom> .
+_:genid11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+# Generated by the OWL API (version 5.1.18) https://github.com/owlcs/owlapi/

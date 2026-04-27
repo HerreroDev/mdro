@@ -1,0 +1,483 @@
+@prefix : <http://www.semanticweb.org/mdro#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@base <http://www.semanticweb.org/mdro#> .
+
+<http://www.semanticweb.org/mdro#> rdf:type owl:Ontology .
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  http://www.semanticweb.org/mdro#addressesIncident
+:addressesIncident rdf:type owl:ObjectProperty ;
+                   rdfs:domain :CorrectiveAction ;
+                   rdfs:range :Incident .
+
+
+###  http://www.semanticweb.org/mdro#hasCorrectiveAction
+:hasCorrectiveAction rdf:type owl:ObjectProperty ;
+                     rdfs:domain :Incident ;
+                     rdfs:range :CorrectiveAction .
+
+
+###  http://www.semanticweb.org/mdro#hasRisk
+:hasRisk rdf:type owl:ObjectProperty ;
+         rdfs:domain :Device ;
+         rdfs:range :Risk .
+
+
+###  http://www.semanticweb.org/mdro#hasRiskClass
+:hasRiskClass rdf:type owl:ObjectProperty ;
+              rdfs:domain :Device ;
+              rdfs:range :RiskClass .
+
+
+###  http://www.semanticweb.org/mdro#involvesDevice
+:involvesDevice rdf:type owl:ObjectProperty ;
+                rdfs:domain :Incident ;
+                rdfs:range :Device .
+
+
+###  http://www.semanticweb.org/mdro#manufacturedBy
+:manufacturedBy rdf:type owl:ObjectProperty ;
+                rdfs:domain :Device ;
+                rdfs:range :Manufacturer .
+
+
+###  http://www.semanticweb.org/mdro#supervisedBy
+:supervisedBy rdf:type owl:ObjectProperty ;
+              rdfs:domain :Manufacturer ;
+              rdfs:range :CompetentAuthority .
+
+
+#################################################################
+#    Data properties
+#################################################################
+
+###  http://www.semanticweb.org/mdro#actionDate
+:actionDate rdf:type owl:DatatypeProperty ;
+            rdfs:domain :CorrectiveAction ;
+            rdfs:range xsd:dateTime .
+
+
+###  http://www.semanticweb.org/mdro#country
+:country rdf:type owl:DatatypeProperty ;
+         rdfs:domain :Manufacturer ;
+         rdfs:range xsd:string .
+
+
+###  http://www.semanticweb.org/mdro#deviceName
+:deviceName rdf:type owl:DatatypeProperty ;
+            rdfs:domain :Device ;
+            rdfs:range xsd:string .
+
+
+###  http://www.semanticweb.org/mdro#devicesAffected
+:devicesAffected rdf:type owl:DatatypeProperty ;
+                 rdfs:domain :CorrectiveAction ;
+                 rdfs:range xsd:integer .
+
+
+###  http://www.semanticweb.org/mdro#eudameSrn
+:eudameSrn rdf:type owl:DatatypeProperty ;
+           rdfs:subPropertyOf owl:topDataProperty ;
+           rdfs:domain :Manufacturer ;
+           rdfs:range xsd:string .
+
+
+###  http://www.semanticweb.org/mdro#imdrfCode
+:imdrfCode rdf:type owl:DatatypeProperty ;
+           rdfs:domain :Risk ;
+           rdfs:range xsd:string .
+
+
+###  http://www.semanticweb.org/mdro#intendedPurpose
+:intendedPurpose rdf:type owl:DatatypeProperty ;
+                 rdfs:domain :Device ;
+                 rdfs:range xsd:string .
+
+
+###  http://www.semanticweb.org/mdro#isActive
+:isActive rdf:type owl:DatatypeProperty ;
+          rdfs:domain :Device ;
+          rdfs:range xsd:boolean .
+
+
+###  http://www.semanticweb.org/mdro#isIVD
+:isIVD rdf:type owl:DatatypeProperty ;
+       rdfs:domain :Device ;
+       rdfs:range xsd:boolean .
+
+
+###  http://www.semanticweb.org/mdro#isImplantable
+:isImplantable rdf:type owl:DatatypeProperty ;
+               rdfs:domain :Device ;
+               rdfs:range xsd:boolean .
+
+
+###  http://www.semanticweb.org/mdro#isReusable
+:isReusable rdf:type owl:DatatypeProperty ;
+            rdfs:domain :Device ;
+            rdfs:range xsd:boolean .
+
+
+###  http://www.semanticweb.org/mdro#manufacturerName
+:manufacturerName rdf:type owl:DatatypeProperty ;
+                  rdfs:domain :Manufacturer ;
+                  rdfs:range xsd:string .
+
+
+###  http://www.semanticweb.org/mdro#outcome
+:outcome rdf:type owl:DatatypeProperty ;
+         rdfs:domain :Incident ;
+         rdfs:range xsd:string .
+
+
+###  http://www.semanticweb.org/mdro#patientAge
+:patientAge rdf:type owl:DatatypeProperty ;
+            rdfs:subPropertyOf owl:topDataProperty ;
+            rdfs:domain :Incident ;
+            rdfs:range xsd:integer .
+
+
+###  http://www.semanticweb.org/mdro#patientSex
+:patientSex rdf:type owl:DatatypeProperty ;
+            rdfs:domain :Incident ;
+            rdfs:range xsd:string .
+
+
+###  http://www.semanticweb.org/mdro#probability
+:probability rdf:type owl:DatatypeProperty ;
+             rdfs:domain :Risk ;
+             rdfs:range xsd:string .
+
+
+###  http://www.semanticweb.org/mdro#reportDate
+:reportDate rdf:type owl:DatatypeProperty ;
+            rdfs:domain :Incident ;
+            rdfs:range xsd:dateTime .
+
+
+###  http://www.semanticweb.org/mdro#severity
+:severity rdf:type owl:DatatypeProperty ;
+          rdfs:domain :Risk ;
+          rdfs:range xsd:string .
+
+
+###  http://www.semanticweb.org/mdro#status
+:status rdf:type owl:DatatypeProperty ;
+        rdfs:domain :CorrectiveAction ;
+        rdfs:range xsd:string .
+
+
+###  http://www.semanticweb.org/mdro#udiDi
+:udiDi rdf:type owl:DatatypeProperty ;
+       rdfs:domain :Device ;
+       rdfs:range xsd:string .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  http://www.semanticweb.org/mdro#ActiveDevice
+:ActiveDevice rdf:type owl:Class ;
+              rdfs:subClassOf :Device .
+
+
+###  http://www.semanticweb.org/mdro#BiologicalRisk
+:BiologicalRisk rdf:type owl:Class ;
+                rdfs:subClassOf :Risk .
+
+
+###  http://www.semanticweb.org/mdro#ClassI
+:ClassI rdf:type owl:Class ;
+        rdfs:subClassOf :RiskClass .
+
+
+###  http://www.semanticweb.org/mdro#ClassIII
+:ClassIII rdf:type owl:Class ;
+          rdfs:subClassOf :RiskClass .
+
+
+###  http://www.semanticweb.org/mdro#ClassIIa
+:ClassIIa rdf:type owl:Class ;
+          rdfs:subClassOf :RiskClass .
+
+
+###  http://www.semanticweb.org/mdro#ClassIIb
+:ClassIIb rdf:type owl:Class ;
+          rdfs:subClassOf :RiskClass .
+
+
+###  http://www.semanticweb.org/mdro#CompetentAuthority
+:CompetentAuthority rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/mdro#CorrectiveAction
+:CorrectiveAction rdf:type owl:Class ;
+                  rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                    owl:onProperty :addressesIncident ;
+                                    owl:allValuesFrom :Incident
+                                  ] ;
+                  rdfs:comment "A field safety corrective action taken in response to an incident"@en ;
+                  rdfs:label "Corrective Action"@en .
+
+
+###  http://www.semanticweb.org/mdro#Device
+:Device rdf:type owl:Class ;
+        rdfs:subClassOf [ rdf:type owl:Restriction ;
+                          owl:onProperty :hasRisk ;
+                          owl:someValuesFrom :Risk
+                        ] ;
+        rdfs:comment "A medical device regulated under the EU MDR/IVDR framework"@en ;
+        rdfs:label "Medical Device"@en .
+
+
+###  http://www.semanticweb.org/mdro#FieldCorrection
+:FieldCorrection rdf:type owl:Class ;
+                 rdfs:subClassOf :CorrectiveAction .
+
+
+###  http://www.semanticweb.org/mdro#HighRiskDevice
+:HighRiskDevice rdf:type owl:Class ;
+                rdfs:subClassOf :Device .
+
+
+###  http://www.semanticweb.org/mdro#IVDDevice
+:IVDDevice rdf:type owl:Class ;
+           rdfs:subClassOf :Device .
+
+
+###  http://www.semanticweb.org/mdro#ImplantableDevice
+:ImplantableDevice rdf:type owl:Class ;
+                   rdfs:subClassOf :Device .
+
+
+###  http://www.semanticweb.org/mdro#Incident
+:Incident rdf:type owl:Class ;
+          rdfs:subClassOf [ rdf:type owl:Restriction ;
+                            owl:onProperty :involvesDevice ;
+                            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                            owl:onClass :Device
+                          ] ;
+          rdfs:comment "A reportable event involving a medical device"@en ;
+          rdfs:label "Incident"@en .
+
+
+###  http://www.semanticweb.org/mdro#MalfunctionRisk
+:MalfunctionRisk rdf:type owl:Class ;
+                 rdfs:subClassOf :Risk .
+
+
+###  http://www.semanticweb.org/mdro#Manufacturer
+:Manufacturer rdf:type owl:Class ;
+              rdfs:label "A legal entity that manufactures medical devices"@en ,
+                         "Manufacturer"@en .
+
+
+###  http://www.semanticweb.org/mdro#NonSeriousIncident
+:NonSeriousIncident rdf:type owl:Class ;
+                    rdfs:subClassOf :Incident .
+
+
+###  http://www.semanticweb.org/mdro#Recall
+:Recall rdf:type owl:Class ;
+        rdfs:subClassOf :CorrectiveAction .
+
+
+###  http://www.semanticweb.org/mdro#RegulatoryFramework
+:RegulatoryFramework rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/mdro#ReusableDevice
+:ReusableDevice rdf:type owl:Class ;
+                rdfs:subClassOf :Device .
+
+
+###  http://www.semanticweb.org/mdro#Risk
+:Risk rdf:type owl:Class ;
+      rdfs:comment "A potential hazard associated with a medical device"@en ;
+      rdfs:label "Risk"@en .
+
+
+###  http://www.semanticweb.org/mdro#RiskClass
+:RiskClass rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/mdro#SafetyAlert
+:SafetyAlert rdf:type owl:Class ;
+             rdfs:subClassOf :CorrectiveAction .
+
+
+###  http://www.semanticweb.org/mdro#SeriousIncident
+:SeriousIncident rdf:type owl:Class ;
+                 rdfs:subClassOf :Incident .
+
+
+###  http://www.semanticweb.org/mdro#UsageRisk
+:UsageRisk rdf:type owl:Class ;
+           rdfs:subClassOf :Risk .
+
+
+#################################################################
+#    Individuals
+#################################################################
+
+###  http://www.semanticweb.org/mdro#FSCA001
+:FSCA001 rdf:type owl:NamedIndividual ,
+                  :Recall ;
+         :addressesIncident :INC001 ;
+         :actionDate "2024-02-01" ;
+         :devicesAffected 850 ;
+         :status "Open" .
+
+
+###  http://www.semanticweb.org/mdro#HeartMate3LVAD
+:HeartMate3LVAD rdf:type owl:NamedIndividual ,
+                         :Device ;
+                :hasRisk :RSK001 ;
+                :manufacturedBy :MedtronicPlc ;
+                :deviceName "\"HeartMate 3 LVAD\"" ;
+                :isActive "true"^^xsd:boolean ;
+                :isImplantable "true"^^xsd:boolean ;
+                rdfs:seeAlso <http://dbpedia.org/resource/HeartMate_3> .
+
+
+###  http://www.semanticweb.org/mdro#INC001
+:INC001 rdf:type owl:NamedIndividual ,
+                 :SeriousIncident ;
+        :involvesDevice :HeartMate3LVAD ;
+        :outcome "Serious patient injury" ;
+        :patientAge 58 ;
+        :reportDate "2024-01-15T00:00:00"^^xsd:dateTime .
+
+
+###  http://www.semanticweb.org/mdro#MedtronicPlc
+:MedtronicPlc rdf:type owl:NamedIndividual ,
+                       :Manufacturer ;
+              :country "Ireland" ;
+              :eudameSrn "SRN-IE-MED-0001" ;
+              :manufacturerName "Medtronic plc" ;
+              rdfs:seeAlso <http://dbpedia.org/resource/Medtronic> .
+
+
+###  http://www.semanticweb.org/mdro#RSK001
+:RSK001 rdf:type owl:NamedIndividual ,
+                 :MalfunctionRisk ;
+        :imdrfCode "A0101" ;
+        :reportDate "Low" ;
+        :severity "Critical" ;
+        rdfs:seeAlso <http://dbpedia.org/resource/Medical_device> .
+
+
+#################################################################
+#    Rules
+#################################################################
+
+<urn:swrl:var#c> rdf:type <http://www.w3.org/2003/11/swrl#Variable> .
+
+<urn:swrl:var#i> rdf:type <http://www.w3.org/2003/11/swrl#Variable> .
+
+<urn:swrl:var#d> rdf:type <http://www.w3.org/2003/11/swrl#Variable> .
+
+<urn:swrl:var#r> rdf:type <http://www.w3.org/2003/11/swrl#Variable> .
+
+[ rdf:type <http://www.w3.org/2003/11/swrl#Imp> ;
+   <http://www.w3.org/2003/11/swrl#body> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#classPredicate> :Device ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#d>
+                                                     ] ;
+                                           rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                      rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> ;
+                                                                  <http://www.w3.org/2003/11/swrl#propertyPredicate> :hasRisk ;
+                                                                  <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#d> ;
+                                                                  <http://www.w3.org/2003/11/swrl#argument2> <urn:swrl:var#r>
+                                                                ] ;
+                                                      rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                                 rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom> ;
+                                                                             <http://www.w3.org/2003/11/swrl#propertyPredicate> :severity ;
+                                                                             <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#r> ;
+                                                                             <http://www.w3.org/2003/11/swrl#argument2> "Critical"
+                                                                           ] ;
+                                                                 rdf:rest rdf:nil
+                                                               ]
+                                                    ]
+                                         ] ;
+   <http://www.w3.org/2003/11/swrl#head> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#classPredicate> :HighRiskDevice ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#d>
+                                                     ] ;
+                                           rdf:rest rdf:nil
+                                         ]
+ ] .
+
+[ rdf:type <http://www.w3.org/2003/11/swrl#Imp> ;
+   <http://www.w3.org/2003/11/swrl#body> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#classPredicate> :Incident ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#i>
+                                                     ] ;
+                                           rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                      rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> ;
+                                                                  <http://www.w3.org/2003/11/swrl#propertyPredicate> :involvesDevice ;
+                                                                  <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#i> ;
+                                                                  <http://www.w3.org/2003/11/swrl#argument2> <urn:swrl:var#d>
+                                                                ] ;
+                                                      rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                                 rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom> ;
+                                                                             <http://www.w3.org/2003/11/swrl#propertyPredicate> :isImplantable ;
+                                                                             <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#d> ;
+                                                                             <http://www.w3.org/2003/11/swrl#argument2> "true"^^xsd:boolean
+                                                                           ] ;
+                                                                 rdf:rest rdf:nil
+                                                               ]
+                                                    ]
+                                         ] ;
+   <http://www.w3.org/2003/11/swrl#head> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#classPredicate> :SeriousIncident ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#i>
+                                                     ] ;
+                                           rdf:rest rdf:nil
+                                         ]
+ ] .
+
+[ rdf:type <http://www.w3.org/2003/11/swrl#Imp> ;
+   <http://www.w3.org/2003/11/swrl#body> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#classPredicate> :CorrectiveAction ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#c>
+                                                     ] ;
+                                           rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                      rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> ;
+                                                                  <http://www.w3.org/2003/11/swrl#propertyPredicate> :addressesIncident ;
+                                                                  <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#c> ;
+                                                                  <http://www.w3.org/2003/11/swrl#argument2> <urn:swrl:var#i>
+                                                                ] ;
+                                                      rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                                 rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom> ;
+                                                                             <http://www.w3.org/2003/11/swrl#propertyPredicate> :status ;
+                                                                             <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#c> ;
+                                                                             <http://www.w3.org/2003/11/swrl#argument2> "Open"
+                                                                           ] ;
+                                                                 rdf:rest rdf:nil
+                                                               ]
+                                                    ]
+                                         ] ;
+   <http://www.w3.org/2003/11/swrl#head> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#classPredicate> :SeriousIncident ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#i>
+                                                     ] ;
+                                           rdf:rest rdf:nil
+                                         ]
+ ] .
+
+###  Generated by the OWL API (version 5.1.18) https://github.com/owlcs/owlapi/

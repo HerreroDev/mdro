@@ -1,0 +1,756 @@
+<?xml version="1.0"?>
+<Ontology xmlns="http://www.w3.org/2002/07/owl#"
+     xml:base="http://www.semanticweb.org/mdro#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     ontologyIRI="http://www.semanticweb.org/mdro#">
+    <Prefix name="" IRI="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-7/"/>
+    <Prefix name="owl" IRI="http://www.w3.org/2002/07/owl#"/>
+    <Prefix name="rdf" IRI="http://www.w3.org/1999/02/22-rdf-syntax-ns#"/>
+    <Prefix name="xml" IRI="http://www.w3.org/XML/1998/namespace"/>
+    <Prefix name="xsd" IRI="http://www.w3.org/2001/XMLSchema#"/>
+    <Prefix name="rdfs" IRI="http://www.w3.org/2000/01/rdf-schema#"/>
+    <Declaration>
+        <Class IRI="ActiveDevice"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="BiologicalRisk"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="ClassI"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="ClassIII"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="ClassIIa"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="ClassIIb"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="CompetentAuthority"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="CorrectiveAction"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="Device"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="FieldCorrection"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="HighRiskDevice"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="IVDDevice"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="ImplantableDevice"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="Incident"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="MalfunctionRisk"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="Manufacturer"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="NonSeriousIncident"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="Recall"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="RegulatoryFramework"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="ReusableDevice"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="Risk"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="RiskClass"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="SafetyAlert"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="SeriousIncident"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="UsageRisk"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="addressesIncident"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="hasCorrectiveAction"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="hasRisk"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="hasRiskClass"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="involvesDevice"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="manufacturedBy"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="supervisedBy"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="actionDate"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="country"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="deviceName"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="devicesAffected"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="eudameSrn"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="imdrfCode"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="intendedPurpose"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="isActive"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="isIVD"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="isImplantable"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="isReusable"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="manufacturerName"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="outcome"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="patientAge"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="patientSex"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="probability"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="reportDate"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="severity"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="status"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="udiDi"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="FSCA001"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="HeartMate3LVAD"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="INC001"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="MedtronicPlc"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="RSK001"/>
+    </Declaration>
+    <SubClassOf>
+        <Class IRI="ActiveDevice"/>
+        <Class IRI="Device"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="BiologicalRisk"/>
+        <Class IRI="Risk"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="ClassI"/>
+        <Class IRI="RiskClass"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="ClassIII"/>
+        <Class IRI="RiskClass"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="ClassIIa"/>
+        <Class IRI="RiskClass"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="ClassIIb"/>
+        <Class IRI="RiskClass"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="CorrectiveAction"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="addressesIncident"/>
+            <Class IRI="Incident"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="Device"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="hasRisk"/>
+            <Class IRI="Risk"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="FieldCorrection"/>
+        <Class IRI="CorrectiveAction"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="HighRiskDevice"/>
+        <Class IRI="Device"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="IVDDevice"/>
+        <Class IRI="Device"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="ImplantableDevice"/>
+        <Class IRI="Device"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="Incident"/>
+        <ObjectExactCardinality cardinality="1">
+            <ObjectProperty IRI="involvesDevice"/>
+            <Class IRI="Device"/>
+        </ObjectExactCardinality>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="MalfunctionRisk"/>
+        <Class IRI="Risk"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="NonSeriousIncident"/>
+        <Class IRI="Incident"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="Recall"/>
+        <Class IRI="CorrectiveAction"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="ReusableDevice"/>
+        <Class IRI="Device"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="SafetyAlert"/>
+        <Class IRI="CorrectiveAction"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="SeriousIncident"/>
+        <Class IRI="Incident"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="UsageRisk"/>
+        <Class IRI="Risk"/>
+    </SubClassOf>
+    <ClassAssertion>
+        <Class IRI="Recall"/>
+        <NamedIndividual IRI="FSCA001"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Device"/>
+        <NamedIndividual IRI="HeartMate3LVAD"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="SeriousIncident"/>
+        <NamedIndividual IRI="INC001"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Manufacturer"/>
+        <NamedIndividual IRI="MedtronicPlc"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="MalfunctionRisk"/>
+        <NamedIndividual IRI="RSK001"/>
+    </ClassAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="addressesIncident"/>
+        <NamedIndividual IRI="FSCA001"/>
+        <NamedIndividual IRI="INC001"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasRisk"/>
+        <NamedIndividual IRI="HeartMate3LVAD"/>
+        <NamedIndividual IRI="RSK001"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="manufacturedBy"/>
+        <NamedIndividual IRI="HeartMate3LVAD"/>
+        <NamedIndividual IRI="MedtronicPlc"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="involvesDevice"/>
+        <NamedIndividual IRI="INC001"/>
+        <NamedIndividual IRI="HeartMate3LVAD"/>
+    </ObjectPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="actionDate"/>
+        <NamedIndividual IRI="FSCA001"/>
+        <Literal>2024-02-01</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="devicesAffected"/>
+        <NamedIndividual IRI="FSCA001"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">850</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="status"/>
+        <NamedIndividual IRI="FSCA001"/>
+        <Literal>Open</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="deviceName"/>
+        <NamedIndividual IRI="HeartMate3LVAD"/>
+        <Literal>&quot;HeartMate 3 LVAD&quot;</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="isActive"/>
+        <NamedIndividual IRI="HeartMate3LVAD"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="isImplantable"/>
+        <NamedIndividual IRI="HeartMate3LVAD"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="outcome"/>
+        <NamedIndividual IRI="INC001"/>
+        <Literal>Serious patient injury</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="patientAge"/>
+        <NamedIndividual IRI="INC001"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">58</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="reportDate"/>
+        <NamedIndividual IRI="INC001"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#dateTime">2024-01-15T00:00:00</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="country"/>
+        <NamedIndividual IRI="MedtronicPlc"/>
+        <Literal>Ireland</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="eudameSrn"/>
+        <NamedIndividual IRI="MedtronicPlc"/>
+        <Literal>SRN-IE-MED-0001</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="manufacturerName"/>
+        <NamedIndividual IRI="MedtronicPlc"/>
+        <Literal>Medtronic plc</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="imdrfCode"/>
+        <NamedIndividual IRI="RSK001"/>
+        <Literal>A0101</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="reportDate"/>
+        <NamedIndividual IRI="RSK001"/>
+        <Literal>Low</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="severity"/>
+        <NamedIndividual IRI="RSK001"/>
+        <Literal>Critical</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="addressesIncident"/>
+        <Class IRI="CorrectiveAction"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="hasCorrectiveAction"/>
+        <Class IRI="Incident"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="hasRisk"/>
+        <Class IRI="Device"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="hasRiskClass"/>
+        <Class IRI="Device"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="involvesDevice"/>
+        <Class IRI="Incident"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="manufacturedBy"/>
+        <Class IRI="Device"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="supervisedBy"/>
+        <Class IRI="Manufacturer"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="addressesIncident"/>
+        <Class IRI="Incident"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="hasCorrectiveAction"/>
+        <Class IRI="CorrectiveAction"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="hasRisk"/>
+        <Class IRI="Risk"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="hasRiskClass"/>
+        <Class IRI="RiskClass"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="involvesDevice"/>
+        <Class IRI="Device"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="manufacturedBy"/>
+        <Class IRI="Manufacturer"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="supervisedBy"/>
+        <Class IRI="CompetentAuthority"/>
+    </ObjectPropertyRange>
+    <SubDataPropertyOf>
+        <DataProperty IRI="eudameSrn"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <SubDataPropertyOf>
+        <DataProperty IRI="patientAge"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <DataPropertyDomain>
+        <DataProperty IRI="actionDate"/>
+        <Class IRI="CorrectiveAction"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="country"/>
+        <Class IRI="Manufacturer"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="deviceName"/>
+        <Class IRI="Device"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="devicesAffected"/>
+        <Class IRI="CorrectiveAction"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="eudameSrn"/>
+        <Class IRI="Manufacturer"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="imdrfCode"/>
+        <Class IRI="Risk"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="intendedPurpose"/>
+        <Class IRI="Device"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="isActive"/>
+        <Class IRI="Device"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="isIVD"/>
+        <Class IRI="Device"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="isImplantable"/>
+        <Class IRI="Device"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="isReusable"/>
+        <Class IRI="Device"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="manufacturerName"/>
+        <Class IRI="Manufacturer"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="outcome"/>
+        <Class IRI="Incident"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="patientAge"/>
+        <Class IRI="Incident"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="patientSex"/>
+        <Class IRI="Incident"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="probability"/>
+        <Class IRI="Risk"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="reportDate"/>
+        <Class IRI="Incident"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="severity"/>
+        <Class IRI="Risk"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="status"/>
+        <Class IRI="CorrectiveAction"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="udiDi"/>
+        <Class IRI="Device"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="actionDate"/>
+        <Datatype abbreviatedIRI="xsd:dateTime"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="country"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="deviceName"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="devicesAffected"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="eudameSrn"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="imdrfCode"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="intendedPurpose"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="isActive"/>
+        <Datatype abbreviatedIRI="xsd:boolean"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="isIVD"/>
+        <Datatype abbreviatedIRI="xsd:boolean"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="isImplantable"/>
+        <Datatype abbreviatedIRI="xsd:boolean"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="isReusable"/>
+        <Datatype abbreviatedIRI="xsd:boolean"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="manufacturerName"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="outcome"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="patientAge"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="patientSex"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="probability"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="reportDate"/>
+        <Datatype abbreviatedIRI="xsd:dateTime"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="severity"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="status"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="udiDi"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DLSafeRule>
+        <Body>
+            <ClassAtom>
+                <Class IRI="CorrectiveAction"/>
+                <Variable IRI="urn:swrl:var#c"/>
+            </ClassAtom>
+            <ObjectPropertyAtom>
+                <ObjectProperty IRI="addressesIncident"/>
+                <Variable IRI="urn:swrl:var#c"/>
+                <Variable IRI="urn:swrl:var#i"/>
+            </ObjectPropertyAtom>
+            <DataPropertyAtom>
+                <DataProperty IRI="status"/>
+                <Variable IRI="urn:swrl:var#c"/>
+                <Literal>Open</Literal>
+            </DataPropertyAtom>
+        </Body>
+        <Head>
+            <ClassAtom>
+                <Class IRI="SeriousIncident"/>
+                <Variable IRI="urn:swrl:var#i"/>
+            </ClassAtom>
+        </Head>
+    </DLSafeRule>
+    <DLSafeRule>
+        <Body>
+            <ClassAtom>
+                <Class IRI="Device"/>
+                <Variable IRI="urn:swrl:var#d"/>
+            </ClassAtom>
+            <ObjectPropertyAtom>
+                <ObjectProperty IRI="hasRisk"/>
+                <Variable IRI="urn:swrl:var#d"/>
+                <Variable IRI="urn:swrl:var#r"/>
+            </ObjectPropertyAtom>
+            <DataPropertyAtom>
+                <DataProperty IRI="severity"/>
+                <Variable IRI="urn:swrl:var#r"/>
+                <Literal>Critical</Literal>
+            </DataPropertyAtom>
+        </Body>
+        <Head>
+            <ClassAtom>
+                <Class IRI="HighRiskDevice"/>
+                <Variable IRI="urn:swrl:var#d"/>
+            </ClassAtom>
+        </Head>
+    </DLSafeRule>
+    <DLSafeRule>
+        <Body>
+            <ClassAtom>
+                <Class IRI="Incident"/>
+                <Variable IRI="urn:swrl:var#i"/>
+            </ClassAtom>
+            <ObjectPropertyAtom>
+                <ObjectProperty IRI="involvesDevice"/>
+                <Variable IRI="urn:swrl:var#i"/>
+                <Variable IRI="urn:swrl:var#d"/>
+            </ObjectPropertyAtom>
+            <DataPropertyAtom>
+                <DataProperty IRI="isImplantable"/>
+                <Variable IRI="urn:swrl:var#d"/>
+                <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
+            </DataPropertyAtom>
+        </Body>
+        <Head>
+            <ClassAtom>
+                <Class IRI="SeriousIncident"/>
+                <Variable IRI="urn:swrl:var#i"/>
+            </ClassAtom>
+        </Head>
+    </DLSafeRule>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>CorrectiveAction</IRI>
+        <Literal xml:lang="en">A field safety corrective action taken in response to an incident</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>CorrectiveAction</IRI>
+        <Literal xml:lang="en">Corrective Action</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>Device</IRI>
+        <Literal xml:lang="en">A medical device regulated under the EU MDR/IVDR framework</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Device</IRI>
+        <Literal xml:lang="en">Medical Device</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>HeartMate3LVAD</IRI>
+        <IRI>http://dbpedia.org/resource/HeartMate_3</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>Incident</IRI>
+        <Literal xml:lang="en">A reportable event involving a medical device</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Incident</IRI>
+        <Literal xml:lang="en">Incident</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Manufacturer</IRI>
+        <Literal xml:lang="en">A legal entity that manufactures medical devices</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Manufacturer</IRI>
+        <Literal xml:lang="en">Manufacturer</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>MedtronicPlc</IRI>
+        <IRI>http://dbpedia.org/resource/Medtronic</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>RSK001</IRI>
+        <IRI>http://dbpedia.org/resource/Medical_device </IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>Risk</IRI>
+        <Literal xml:lang="en">A potential hazard associated with a medical device</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Risk</IRI>
+        <Literal xml:lang="en">Risk</Literal>
+    </AnnotationAssertion>
+</Ontology>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
